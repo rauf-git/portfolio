@@ -67,11 +67,9 @@ export function StackAndAbout() {
               Tailwind CSS, and Cloudflare Pages.
             </p>
             <p>
-              Alongside freelance web projects, I work as a Junior Research Analyst at{' '}
-              <strong className="text-[var(--text-primary)]">Excelra Knowledge Solutions</strong>,
-              curating and verifying structured records with 98% accuracy. That attention to
-              detail carries directly into how I organize content, validate forms, and deliver
-              clean, practical interfaces for clients.
+              I focus on clean layouts, practical content-management workflows for non-technical
+              owners, and fast static or edge-hosted deployments — turning client requirements into
+              clear, maintainable web experiences.
             </p>
 
             <div className="grid grid-cols-1 gap-4 border-t border-[var(--border-subtle)] pt-6 sm:grid-cols-3">
