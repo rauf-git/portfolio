@@ -7,7 +7,6 @@ export interface ProjectItem {
   role: string;
   tech: string[];
   liveUrl?: string;
-  repoUrl?: string;
   siteSnip?: string;
   adminSnip?: string;
 }
@@ -33,7 +32,6 @@ export const PROJECTS: ProjectItem[] = [
       'Engineered an animated resort storefront with room detail views, safety policy modals, and a dedicated backend connected to Cloudflare D1 migrations for live inventory and inquiry management.',
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Vite', 'Framer Motion', 'React Router', 'Cloudflare D1', 'Wrangler'],
-    repoUrl: 'https://github.com/sevenstarchirala/sevenstar',
     siteSnip: snip('sevenstar-site.png'),
   },
   {
@@ -58,7 +56,6 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Motion', 'React Router', 'Cloudflare D1', 'Vitest', 'Tailwind CSS'],
     liveUrl: 'https://shivairrigation.in',
-    repoUrl: 'https://github.com/shivairrigations/shivairrigations',
     siteSnip: snip('shiva-site.png'),
     adminSnip: snip('shiva-admin.png'),
   },
@@ -72,7 +69,6 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Frontend Developer',
     tech: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'Lucide React'],
     liveUrl: 'https://inflixmarketing.in',
-    repoUrl: 'https://github.com/Inflixmarketing/inflix-website',
     siteSnip: snip('inflix-site.png'),
     adminSnip: snip('inflix-admin.png'),
   },
@@ -132,7 +128,6 @@ export const PROJECTS: ProjectItem[] = [
       'Built a responsive hospitality web app paired with an authenticated CMS covering Rooms, Amenities, Gallery, Content, Settings, and Security routes backed by Cloudflare Pages Functions and Zod validation.',
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Vite', 'React Router', 'Zod', 'Tailwind CSS', 'Cloudflare Pages'],
-    repoUrl: 'https://github.com/sevenstarchirala/kavuri',
     siteSnip: snip('kavuri-site.png'),
     adminSnip: snip('kavuri-admin.png'),
   },

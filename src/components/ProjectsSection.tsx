@@ -162,17 +162,7 @@ function ProjectCard({
               {project.role}
             </span>
             <div className="flex items-center gap-3">
-              {project.repoUrl && (
-                <a
-                  href={project.repoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-mono-ui text-xs tracking-[0.08em] text-[var(--text-secondary)] uppercase transition-colors hover:text-[var(--accent)]"
-                >
-                  REPO ↗
-                </a>
-              )}
-              {project.liveUrl && (
+              {project.liveUrl ? (
                 <a
                   href={project.liveUrl}
                   target="_blank"
@@ -181,8 +171,7 @@ function ProjectCard({
                 >
                   LIVE SITE ↗
                 </a>
-              )}
-              {!project.liveUrl && !project.repoUrl && (
+              ) : (
                 <span className="font-mono-ui text-xs font-bold tracking-[0.1em] text-[var(--accent)] uppercase">
                   {project.title}
                 </span>
