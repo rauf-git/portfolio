@@ -67,6 +67,7 @@ export const PROJECTS: ProjectItem[] = [
       'Developed a product catalog, shopping bag flow, and owner sign-in admin portal on Cloudflare Pages and D1, complete with unit test coverage via Vitest and TypeScript strict checks.',
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Motion', 'React Router', 'Cloudflare D1', 'Vitest', 'Tailwind CSS'],
+    siteSnip: snip('shiva-site.png'),
     adminSnip: snip('shiva-admin.png'),
   },
   {
