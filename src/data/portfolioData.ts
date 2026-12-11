@@ -6,11 +6,13 @@ export interface ProjectItem {
   summary: string;
   role: string;
   tech: string[];
+  liveUrl?: string;
+  repoUrl?: string;
   siteSnip?: string;
   adminSnip?: string;
 }
 
-const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=2`;
+const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=3`;
 
 export const PROFILE = {
   name: 'Mohammad Abdul Rawoof',
@@ -23,28 +25,16 @@ export const PROFILE = {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'kavuri',
-    title: 'Kavuri Grand',
-    category: 'HOSPITALITY & ADMIN CMS',
-    headline: 'Hotel booking showcase with a full multi-module admin portal',
-    summary:
-      'Built a responsive hospitality web app paired with an authenticated CMS covering Rooms, Amenities, Gallery, Content, Settings, and Security routes backed by Cloudflare Pages Functions and Zod validation.',
-    role: 'Full-Stack Developer',
-    tech: ['React', 'TypeScript', 'Vite', 'React Router', 'Zod', 'Tailwind CSS', 'Cloudflare Pages'],
-    siteSnip: snip('kavuri-site.png'),
-    adminSnip: snip('kavuri-admin.png'),
-  },
-  {
     id: 'sevenstar',
     title: 'Sevenstar Beach Resort',
     category: 'RESORT & D1 BACKEND',
     headline: 'Coastal resort platform powered by Cloudflare D1 SQLite',
     summary:
-      'Engineered an animated resort storefront with room detail views, safety policy modals, and a dedicated admin portal connected to Cloudflare D1 migrations for live inventory and inquiry management.',
+      'Engineered an animated resort storefront with room detail views, safety policy modals, and a dedicated backend connected to Cloudflare D1 migrations for live inventory and inquiry management.',
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Vite', 'Framer Motion', 'React Router', 'Cloudflare D1', 'Wrangler'],
+    repoUrl: 'https://github.com/sevenstarchirala/sevenstar',
     siteSnip: snip('sevenstar-site.png'),
-    adminSnip: snip('sevenstar-admin.png'),
   },
   {
     id: 'fleu',
@@ -67,6 +57,8 @@ export const PROJECTS: ProjectItem[] = [
       'Developed a product catalog, shopping bag flow, and owner sign-in admin portal on Cloudflare Pages and D1, complete with unit test coverage via Vitest and TypeScript strict checks.',
     role: 'Full-Stack Developer',
     tech: ['React', 'TypeScript', 'Motion', 'React Router', 'Cloudflare D1', 'Vitest', 'Tailwind CSS'],
+    liveUrl: 'https://shivairrigation.in',
+    repoUrl: 'https://github.com/shivairrigations/shivairrigations',
     siteSnip: snip('shiva-site.png'),
     adminSnip: snip('shiva-admin.png'),
   },
@@ -79,6 +71,8 @@ export const PROJECTS: ProjectItem[] = [
       'Created an SEO-routed marketing agency web app with animated hero typography and a standalone AdminDashboard view that cleanly unmounts public DOM to prevent scroll bleed.',
     role: 'Frontend Developer',
     tech: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'Lucide React'],
+    liveUrl: 'https://inflixmarketing.in',
+    repoUrl: 'https://github.com/Inflixmarketing/inflix-website',
     siteSnip: snip('inflix-site.png'),
     adminSnip: snip('inflix-admin.png'),
   },
@@ -91,6 +85,7 @@ export const PROJECTS: ProjectItem[] = [
       'Built a multi-route NGO web platform covering agroforestry, AWD, and carbon credit programs alongside a custom dark-themed CMS Studio admin login and management portal.',
     role: 'Web Developer',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Multi-Page Architecture', 'Custom Admin Portal'],
+    liveUrl: 'https://sadanagreensociety.com',
     siteSnip: snip('sadhana-site.png'),
     adminSnip: snip('sadhana-admin.png'),
   },
@@ -114,6 +109,7 @@ export const PROJECTS: ProjectItem[] = [
       'Delivered a fast, zero-dependency study-abroad web platform with country destination cards, responsive CSS grid layouts, and instant static edge delivery on Vercel.',
     role: 'Frontend Developer',
     tech: ['HTML5', 'CSS3', 'Vanilla JS', 'Vercel'],
+    liveUrl: 'https://globalscholar-study-abroad.vercel.app',
     siteSnip: snip('abroad-site.png'),
   },
   {
@@ -125,6 +121,20 @@ export const PROJECTS: ProjectItem[] = [
       'Engineered a custom frontend paired with Python deployment scripts (build_site.py, create_custom_theme.py) to automate theme generation, product creation, and WordPress publishing.',
     role: 'Web & Automation Engineer',
     tech: ['HTML/CSS/JS', 'Python Automation', 'WordPress', 'WooCommerce'],
+    liveUrl: 'https://genophyteremedies.com',
+  },
+  {
+    id: 'kavuri',
+    title: 'Kavuri Grand',
+    category: 'HOSPITALITY & ADMIN CMS',
+    headline: 'Hotel booking showcase with a full multi-module admin portal',
+    summary:
+      'Built a responsive hospitality web app paired with an authenticated CMS covering Rooms, Amenities, Gallery, Content, Settings, and Security routes backed by Cloudflare Pages Functions and Zod validation.',
+    role: 'Full-Stack Developer',
+    tech: ['React', 'TypeScript', 'Vite', 'React Router', 'Zod', 'Tailwind CSS', 'Cloudflare Pages'],
+    repoUrl: 'https://github.com/sevenstarchirala/kavuri',
+    siteSnip: snip('kavuri-site.png'),
+    adminSnip: snip('kavuri-admin.png'),
   },
 ];
 

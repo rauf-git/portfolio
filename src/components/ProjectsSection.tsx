@@ -157,13 +157,37 @@ function ProjectCard({
               </span>
             ))}
           </div>
-          <div className="mt-4 flex items-center justify-between border-t border-[var(--border-subtle)] pt-3">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-3">
             <span className="font-mono-ui text-xs tracking-[0.08em] text-[var(--text-muted)] uppercase">
               {project.role}
             </span>
-            <span className="font-mono-ui text-xs font-bold tracking-[0.1em] text-[var(--accent)] uppercase">
-              {project.title}
-            </span>
+            <div className="flex items-center gap-3">
+              {project.repoUrl && (
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-mono-ui text-xs tracking-[0.08em] text-[var(--text-secondary)] uppercase transition-colors hover:text-[var(--accent)]"
+                >
+                  REPO ↗
+                </a>
+              )}
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-mono-ui border border-[var(--accent)] bg-[var(--accent-tint)] px-2 py-0.5 text-xs font-bold tracking-[0.08em] text-[var(--accent)] uppercase transition-colors hover:bg-[var(--accent)] hover:text-white"
+                >
+                  LIVE SITE ↗
+                </a>
+              )}
+              {!project.liveUrl && !project.repoUrl && (
+                <span className="font-mono-ui text-xs font-bold tracking-[0.1em] text-[var(--accent)] uppercase">
+                  {project.title}
+                </span>
+              )}
+            </div>
           </div>
         </div>
       </div>
