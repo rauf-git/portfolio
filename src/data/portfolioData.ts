@@ -11,7 +11,7 @@ export interface ProjectItem {
   adminSnip?: string;
 }
 
-const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=4`;
+const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=5`;
 
 export const PROFILE = {
   name: 'Mohammad Abdul Rawoof',
@@ -32,6 +32,7 @@ export const PROJECTS: ProjectItem[] = [
       'Built an animated resort storefront with room detail views, booking policy modals, and a Cloudflare D1-backed setup for managing resort content and guest inquiries.',
     role: 'Web Developer',
     tech: ['React', 'TypeScript', 'Vite', 'Framer Motion', 'React Router', 'Cloudflare D1', 'Wrangler'],
+    liveUrl: 'https://sevenstarbeachresort.in',
     siteSnip: snip('sevenstar-site.png'),
   },
   {

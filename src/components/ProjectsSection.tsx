@@ -188,6 +188,26 @@ export function ProjectsSection() {
   const [filter, setFilter] = useState<'ALL' | 'ADMIN' | 'FRONTEND'>('ALL');
   const [lightbox, setLightbox] = useState<{ src: string; title: string } | null>(null);
 
+  // Lock background page scroll (both <html> and <body>) & support Escape key while lightbox is open
+  useEffect(() => {
+    if (!lightbox) return;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    const prevBodyOverflow = document.body.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightbox(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      document.body.style.overflow = prevBodyOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [lightbox]);
+
   const filtered = PROJECTS.filter((p) => {
     if (filter === 'ALL') return true;
     if (filter === 'ADMIN') return Boolean(p.adminSnip);
@@ -242,13 +262,13 @@ export function ProjectsSection() {
           role="dialog"
           aria-modal="true"
           onClick={() => setLightbox(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm md:p-10"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm md:p-8"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[90vh] w-full max-w-6xl border border-[var(--border-strong)] bg-[var(--surface-base)]"
+            className="relative flex max-h-[92vh] w-full max-w-6xl flex-col border border-[var(--border-strong)] bg-[var(--surface-base)]"
           >
-            <div className="flex items-center justify-between border-b border-[var(--border-subtle)] px-4 py-3">
+            <div className="flex shrink-0 items-center justify-between border-b border-[var(--border-subtle)] px-4 py-3">
               <span className="font-mono-ui text-xs font-bold tracking-[0.14em] text-[var(--text-primary)] uppercase">
                 {lightbox.title}
               </span>
@@ -260,8 +280,8 @@ export function ProjectsSection() {
                 CLOSE [ESC]
               </button>
             </div>
-            <div className="max-h-[78vh] overflow-auto bg-[#0c0b0a]">
-              <img src={lightbox.src} alt={lightbox.title} className="h-auto w-full" />
+            <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain bg-[#0c0b0a]">
+              <img src={lightbox.src} alt={lightbox.title} className="block h-auto w-full" />
             </div>
           </div>
         </div>
