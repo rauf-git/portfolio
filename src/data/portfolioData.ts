@@ -56,7 +56,7 @@ export const PROJECTS: ProjectItem[] = [
       'Built a product catalog, shopping bag flow, and owner sign-in admin portal hosted on Cloudflare Pages and D1, allowing non-technical owners to update products and business details.',
     role: 'Web & CMS Developer',
     tech: ['React', 'TypeScript', 'Motion', 'React Router', 'Cloudflare D1', 'Vitest', 'Tailwind CSS'],
-    liveUrl: 'https://shivairrigation.in',
+    liveUrl: 'https://shivairrigations.in/',
     siteSnip: snip('shiva-site.png'),
     adminSnip: snip('shiva-admin.png'),
   },
