@@ -10,7 +10,7 @@ export interface ProjectItem {
   adminSnip?: string;
 }
 
-const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}`;
+const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=2`;
 
 export const PROFILE = {
   name: 'Mohammad Abdul Rawoof',
