@@ -47,17 +47,17 @@ export function Hero() {
         {/* Left Column: Editorial / Dot-matrix intro */}
         <div className="order-2 lg:order-1">
           <p className="font-mono-ui mb-3 text-xs tracking-[0.22em] text-[var(--text-muted)] uppercase">
-            ANDHRA PRADESH, INDIA · FREELANCE & FULL-STACK
+            ANDHRA PRADESH, INDIA · WEB &amp; UI DEVELOPMENT
           </p>
           <h1 className="font-display text-5xl leading-[1.02] font-black tracking-tight text-[var(--text-primary)] sm:text-6xl lg:text-[4.25rem]">
             {displayName}
           </h1>
           <p className="mt-2 text-lg font-medium text-[var(--text-secondary)] sm:text-xl">
-            Full-Stack Web Developer &amp; UI Engineer
+            Web Developer &amp; UI Builder
           </p>
 
           <p className="mt-8 max-w-[46ch] text-xl leading-[1.6] text-[var(--text-secondary)]">
-            Building production websites, booking systems, and custom admin panels that feel{' '}
+            Designing and shipping responsive client websites and custom admin panels that feel{' '}
             <span className="aero-word mx-0.5">{CYCLING_WORDS[wordIndex]}</span>
           </p>
 

@@ -61,17 +61,17 @@ export function StackAndAbout() {
 
           <div className="space-y-5 text-base leading-relaxed text-[var(--text-secondary)] lg:col-span-7">
             <p>
-              I’m <strong className="text-[var(--text-primary)]">{PROFILE.name}</strong>, a
-              full-stack web developer based in {PROFILE.location}. I design and ship fast client
-              websites, booking platforms, and custom admin dashboards using React, Next.js,
-              TypeScript, Tailwind CSS, and Cloudflare edge infrastructure.
+              I’m <strong className="text-[var(--text-primary)]">{PROFILE.name}</strong>, a web
+              developer based in {PROFILE.location}. I design, structure, and ship responsive client
+              websites, business portals, and custom admin panels using React, Next.js, TypeScript,
+              Tailwind CSS, and Cloudflare Pages.
             </p>
             <p>
-              Alongside freelance web engineering, I work as a Junior Research Analyst at{' '}
+              Alongside freelance web projects, I work as a Junior Research Analyst at{' '}
               <strong className="text-[var(--text-primary)]">Excelra Knowledge Solutions</strong>,
-              curating and validating structured records in complex databases with 98% accuracy.
-              That analytical discipline carries directly into how I model schemas, validate forms
-              with Zod, and build reliable admin portals.
+              curating and verifying structured records with 98% accuracy. That attention to
+              detail carries directly into how I organize content, validate forms, and deliver
+              clean, practical interfaces for clients.
             </p>
 
             <div className="grid grid-cols-1 gap-4 border-t border-[var(--border-subtle)] pt-6 sm:grid-cols-3">
@@ -96,7 +96,7 @@ export function StackAndAbout() {
                   FOCUS
                 </span>
                 <span className="mt-1 block text-sm font-semibold text-[var(--text-primary)]">
-                  Full-Stack Web &amp; Admin CMS
+                  Web UI &amp; Admin Dashboards
                 </span>
               </div>
             </div>

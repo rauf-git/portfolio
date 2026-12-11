@@ -83,7 +83,7 @@ export function PixelFooter() {
           {/* Left 6 columns */}
           <div className="flex flex-col justify-between gap-8 md:col-span-6">
             <p className="max-w-[34ch] text-xl leading-[1.45] font-medium text-[var(--text-primary)] sm:text-2xl">
-              I’m a full-stack developer who cares about the small details — from crisp UI to reliable admin backends.
+              I’m a web developer who cares about the small details — from clean interfaces to practical admin dashboards.
             </p>
 
             <div>
