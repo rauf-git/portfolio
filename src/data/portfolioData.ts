@@ -11,7 +11,7 @@ export interface ProjectItem {
   adminSnip?: string;
 }
 
-const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=3`;
+const snip = (file: string) => `${import.meta.env.BASE_URL}snips/${file}?v=4`;
 
 export const PROFILE = {
   name: 'Mohammad Abdul Rawoof',

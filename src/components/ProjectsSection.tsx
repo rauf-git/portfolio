@@ -121,7 +121,7 @@ function ProjectCard({
         >
           <PixelShutterImage src={activeSrc} alt={`${project.title} ${viewMode} screenshot`} />
           <span className="font-mono-ui pointer-events-none absolute right-3 bottom-3 border border-[var(--border-subtle)] bg-[var(--surface-scrim)] px-2 py-1 text-[10px] tracking-[0.14em] text-[var(--text-primary)] uppercase opacity-0 backdrop-blur-sm transition-opacity duration-150 group-hover:opacity-100">
-            EXPAND SNIP ↗
+            FULL PAGE SNIP ↗
           </span>
         </button>
       ) : (
